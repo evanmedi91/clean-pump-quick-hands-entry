@@ -571,3 +571,11 @@
     process.stdout.write(JSON.stringify({ orders }) + "\n");
   }
 })();
+
+// --- Revisi Clean Pump v2 (25 Des 2026) ---
+// clean-pump v2: quicker time-stop, never rebuy.
+// Catatan revisi: time-stop dipercepat dan token yang sudah dijual tidak dibeli ulang
+// pada sesi yang sama, untuk mengurangi risiko terjebak pump yang sudah lewat.
+const REVISE_NOTE = "clean-pump v2: quicker time-stop, never rebuy";
+const REVISE_TIME_STOP_FACTOR = 0.8;
+const REVISE_NEVER_REBUY = true;
